@@ -58,7 +58,7 @@ body {
   display: flex;
   justify-content: center;  
   align-items: center;
-  margin: 5rem auto 0;
+  margin: 7rem auto 0;
   background-color: var(--color-white);
   color: var(--color-dark);
   text-decoration: none;
@@ -66,4 +66,29 @@ body {
 
 .explore:hover {
   box-shadow: 0 0 0 2rem rgb(255 255 255 / 0.1);
+}
+
+header {
+  padding: 1.5rem;
+  justify-content: space-between;
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  width: 2.7rem;
+}
+
+.menu-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.menu-btn img {
+  width: 1.85rem;
+}
+
+header nav {
+  display: none;
 }
