@@ -91,4 +91,37 @@ header {
 
 header nav {
   display: none;
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 16rem;
+  padding: 7rem 0 7rem 2rem;
+  background: rgb(255 255 255 / 0.08);
+  backdrop-filter: blur(2rem);
 }
+
+header nav.open { display: block; }
+
+nav ul { list-style: none;}
+nav li { margin-bottom: 2rem;
+  border-right: 4px solid transparent;
+}
+
+nav li.active {
+  border-right-color: var(--color-white);
+}
+
+nav a {
+  color: var(--color-white);
+  text-decoration: none;
+  text-transform: uppercase;
+  font-family: 'Barlow Condensed', sans-serif;
+  letter-spacing: 2.7px;
+}
+
+.menu-btn {
+  position: relative;
+  z-index: 1;
+}
+
