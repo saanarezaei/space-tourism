@@ -112,6 +112,10 @@ nav li.active {
   border-right-color: var(--color-white);
 }
 
+nav li:hover {
+  border-right-color: rgb(255 255 255 / 0.5);
+}
+
 nav a {
   color: var(--color-white);
   text-decoration: none;
@@ -123,5 +127,34 @@ nav a {
 .menu-btn {
   position: relative;
   z-index: 1;
+}
+
+
+@media (min-width: 40em) {
+  .home{
+    background-image: url('../assets/home/background-home-tablet.jpg');
+  }
+
+  .home h1 {
+    font-size:1.5rem ;
+    letter-spacing: 3.5px;
+  }
+
+  .home h1 span {
+    font-size: 9.5rem;
+  }
+
+  .home p {
+    font-size: 1rem;
+    margin: 0 8rem;
+    padding: 0;
+  }
+
+  .explore {
+    width: 15.5rem;
+    height: 15.5rem;
+    font-size: 2rem;
+  }
+
 }
 
