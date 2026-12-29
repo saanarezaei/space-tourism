@@ -124,6 +124,11 @@ nav a {
   letter-spacing: 2.7px;
 }
 
+nav a span {
+  font-weight: 700;
+  margin-right: 0.5rem;
+}
+
 .menu-btn {
   position: relative;
   z-index: 1;
@@ -134,6 +139,10 @@ nav a {
   .home{
     background-image: url('../assets/home/background-home-tablet.jpg');
   }
+
+  .home main { padding-top: 8rem; }
+
+  nav li:first-child span { display: none; }
 
   .home h1 {
     font-size:1.5rem ;
@@ -151,9 +160,10 @@ nav a {
   }
 
   .explore {
-    width: 15.5rem;
-    height: 15.5rem;
+    width: 16rem;
+    height: 16rem;
     font-size: 2rem;
+    margin-top: 4rem;
   }
 
   .logo {
@@ -174,16 +184,20 @@ nav a {
     position: static;
     width: auto;
     padding: 0 3rem;
+    flex: 1;
+    margin-left: 2.5rem;
+    padding: 0 2.5rem;
   }
 
   nav ul {
     display: flex;
-    gap: 2.25rem;
+    gap: 3rem;
+    justify-content: flex-end;
   }
 
   nav li {
     margin-bottom: 0;
-    padding: 1.85rem 0;
+    padding: 2rem 0;
     border-right: none;
     border-bottom: 3px solid transparent;
   }
