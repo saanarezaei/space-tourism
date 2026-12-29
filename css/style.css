@@ -211,3 +211,59 @@ nav a span {
   }
 
 }
+
+@media (min-width: 70em) {
+
+  .home {
+    background-image: url('../assets/home/background-home-desktop.jpg');
+    display: flex;
+    flex-direction: column;
+  }
+
+  .home main {
+    display: flex;
+    flex: 1;
+    align-items: flex-end;
+    justify-content: space-between;
+    padding: 8rem 10rem;
+  }
+
+  .home h1,
+  .home p { text-align: left; }
+
+  .home h1 { font-size: 1.75rem; letter-spacing: 4.7px; }
+
+  .home h1 span { font-size: 9rem; }
+
+  .home main > div { max-width: 33rem; }
+
+  .explore { margin: 0; }
+
+  .home p {
+    font-size: 1.2rem;
+    margin: 0;
+  }
+
+  header { padding: 2.5rem 0 0 4rem; }
+
+  header nav,
+  header nav.open {
+    flex: none;
+    margin-left: 0;
+    padding: 0 4rem 0 8rem;
+    order: 2;
+  }
+
+  header::after {
+    content: "";
+    order: 1;
+    flex: 1;
+    height: 1px;
+    margin: 0 -2rem 0 4rem;
+    background: rgb(255 255 255 / 0.25);
+    position: relative;
+    z-index: 1;
+  }
+
+  nav li:first-child span { display: inline; }
+}
