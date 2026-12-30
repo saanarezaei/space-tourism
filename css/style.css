@@ -135,6 +135,10 @@ nav a span {
 }
 
 
+.destination {
+  background-image: url('../assets/destination/background-destination-mobile.jpg');
+}
+
 @media (min-width: 40em) {
   .home{
     background-image: url('../assets/home/background-home-tablet.jpg');
@@ -210,6 +214,11 @@ nav a span {
     border-bottom-color: var(--color-white);
   }
 
+
+  .destination {
+    background-image: url('../assets/destination/background-destination-tablet.jpg');
+  }
+
 }
 
 @media (min-width: 70em) {
@@ -266,4 +275,9 @@ nav a span {
   }
 
   nav li:first-child span { display: inline; }
+
+
+  .destination {
+    background-image: url('../assets/destination/background-destination-desktop.jpg');
+  }
 }

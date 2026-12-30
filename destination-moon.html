@@ -7,31 +7,66 @@
   <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32x32.png">
   
   <title>Frontend Mentor | Space tourism website</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow&family=Barlow+Condensed&family=Bellefair&display=block" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+
 </head>
-<body>
+<body class="destination">
 
-  00 Home
-  01 Destination
-  02 Crew
-  03 Technology
+  <header>
+    <a href="index.html">
+      <img src="assets/shared/logo.svg" alt="Home" class="logo">
+    </a>
+    <button class="menu-btn" aria-label="Open menu">
+      <img src="assets/shared/icon-hamburger.svg" alt="">
+    </button>
+    <nav>
+      <ul>
+        <li><a href="index.html"><span>00</span> Home</a></li>
+        <li class="active"><a href="destination-moon.html"><span>01</span> Destination</a></li>
+        <li><a href="crew-commander.html"><span>02</span> Crew</a></li>
+        <li><a href="technology-vehicle.html"><span>03</span> Technology</a></li>
+      </ul>
+    </nav>
+  </header>
 
-  01 Pick your destination
+  <main>
+    <h1><span>01</span> Pick your destination</h1>
 
-  Moon
-  Mars
-  Europa
-  Titan
+    <img src='assets/destination/image-moon.png' alt="The Moon" class="planet">
+    
+    <div class="info">
+      <ul class="tabs">
+        <li class="active"><a href="destination-moon.html">Moon</a></li>
+        <li><a href="destination-mars.html">Mars</a></li>
+        <li><a href="destination-europa.html">Europa</a></li>
+        <li><a href="destination-titan.html">Titan</a></li>
+      </ul>
 
-  Moon
+      <h2>Moon</h2>
 
-  See our planet as you’ve never seen it before. A perfect relaxing trip away to help 
-  regain perspective and come back refreshed. While you’re there, take in some history 
-  by visiting the Luna 2 and Apollo 11 landing sites.
+      <p>See our planet as you’ve never seen it before. A perfect relaxing trip away to help 
+      regain perspective and come back refreshed. While you’re there, take in some history 
+      by visiting the Luna 2 and Apollo 11 landing sites.</p>
+      
+      <div class="stats">
+        <div>
+          <h3>Avg. distance</h3>
+          <p>384,400 km</p>
+        </div>
 
-  Avg. distance
-  384,400 km
+        <div>
+          <h3>Est. travel time</h3>
+          <p>3 days</p>
+        </div>
+      </div>
 
-  Est. travel time
-  3 days
+    </div>
+  </main>
+  <script src="js/main.js"></script>
 </body>
 </html>
