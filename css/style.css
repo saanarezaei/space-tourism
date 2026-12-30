@@ -137,7 +137,72 @@ nav a span {
 
 .destination {
   background-image: url('../assets/destination/background-destination-mobile.jpg');
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
 }
+
+.destination main {
+  padding: 0 1.5rem 3rem;
+  text-align: center;
+}
+
+.destination h1 {
+  font-family: 'Barlow Condensed' , sans-serif;
+  font-size: 1rem;
+  color: var(--color-white);
+  letter-spacing: 2.7px;
+  text-transform: uppercase;
+  font-weight: 400;
+}
+
+.destination h1 span {
+  font-weight:700 ;
+  color:rgb(255 255 255 / 0.25); ;
+  margin-right: 1rem ;
+}
+
+.planet {
+  width: 10rem;
+  margin: 3rem auto;
+  display: block;
+
+}
+
+.tabs {
+  list-style: none;
+  display: flex;
+  gap: 1.75rem;
+  justify-content: center;
+  margin-bottom: 1.25rem;
+}
+
+.tabs li {
+  border-bottom: 3px solid transparent;
+  margin-bottom: 2rem;
+}
+
+.tabs a {
+  color: var(--color-light);
+  text-decoration: none;
+  text-transform: uppercase;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 0.875rem;
+  letter-spacing: 2.3px;
+}
+
+.tabs li:hover {
+  border-bottom-color: rgb(255 255 255 / 0.5);
+}
+
+.tabs li.active {
+  border-bottom-color: var(--color-white);
+}
+
+.tabs li.active a {
+  color: var(--color-white);
+}
+
 
 @media (min-width: 40em) {
   .home{
