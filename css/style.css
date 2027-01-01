@@ -163,8 +163,8 @@ nav a span {
 }
 
 .planet {
-  width: 10rem;
-  margin: 3rem auto;
+  width: 9rem;
+  margin: 2rem auto;
   display: block;
 
 }
@@ -174,12 +174,12 @@ nav a span {
   display: flex;
   gap: 1.75rem;
   justify-content: center;
-  margin-bottom: 1.25rem;
+  margin-bottom: 0.75rem;
 }
 
 .tabs li {
   border-bottom: 3px solid transparent;
-  margin-bottom: 2rem;
+
 }
 
 .tabs a {
@@ -201,6 +201,45 @@ nav a span {
 
 .tabs li.active a {
   color: var(--color-white);
+}
+
+.destination h2 {
+  font-family: 'Bellefair' , serif;
+  font-size: 3.5rem;
+  font-weight: 400;
+  color: var(--color-white);
+  display: block;
+  text-transform: uppercase;
+}
+
+.info p {
+  font-size: 0.9375rem;
+}
+
+.stats {
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgb(255 255 255 / 0.25);
+}
+
+.stats h3 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 0.875rem;
+  font-weight: 400;
+  letter-spacing: 2.3px;
+  text-transform: uppercase;
+}
+
+.stats div p {
+  font-family: 'Bellefair', serif;
+  font-size: 1.75rem;
+  text-transform: uppercase;
+  color: var(--color-white);
+  margin-bottom: 1.5rem;
+}
+
+.destination header {
+  padding-block: 1rem;
 }
 
 
