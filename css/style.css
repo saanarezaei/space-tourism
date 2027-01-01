@@ -402,7 +402,7 @@ nav a span {
   header nav.open {
     flex: none;
     margin-left: 0;
-    padding: 0 4rem 0 8rem;
+    padding: 0 4rem 0 15rem;
     order: 2;
   }
 
@@ -422,5 +422,52 @@ nav a span {
 
   .destination {
     background-image: url('../assets/destination/background-destination-desktop.jpg');
+    display: flex;
+    flex-direction: column;
   }
+
+  .destination main {
+    display: grid;
+    grid-template-columns: 30rem 28rem;
+    column-gap: 14rem;
+    justify-content: start;
+    align-items: start;
+    padding: 0 0 2rem 10rem;
+  }
+
+  .destination h1 {
+    grid-column: 1 / -1;
+    margin: 3rem 0 0;
+    font-size: 1.75rem;
+    letter-spacing: 4.7px;
+    
+  }
+
+  .planet {
+    width: 28rem;
+    margin: 8rem 0 0;
+  }
+
+  .info {
+    margin: 6.5rem 0 0;
+    max-width: 28rem;
+    text-align: left;
+  }
+
+  .destination h2 {
+    font-size: 6.25rem;
+  }
+
+  .destination header {
+    padding: 2.5rem 0 0 4rem;
+  }
+  
+  .tabs , .stats {
+    justify-content: flex-start;
+  }
+
+  .stats {
+    gap: 5rem;
+  }
+
 }
