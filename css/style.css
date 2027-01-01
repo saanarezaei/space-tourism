@@ -323,6 +323,45 @@ nav a span {
     background-image: url('../assets/destination/background-destination-tablet.jpg');
   }
 
+  .destination header {
+    padding: 0 0 0 2.5rem;
+  }
+
+  .destination h1 {
+    text-align: left;
+    margin: 2.5rem 1rem 0;
+    font-size: 1.25rem;
+    letter-spacing: 3.4px;
+  }
+  
+  .planet {
+    width: 18.5rem;
+    margin: 3.5rem auto 4rem;
+  }
+
+
+  .tabs a {
+    font-size: 1rem;
+  }
+
+  .destination h2 {
+    font-size: 5rem;
+    margin-top: 0;
+  }
+
+  .info {
+    max-width: 34rem;
+    margin: 0 auto;
+  }
+
+  .info p {
+    font-size: 1rem;
+  }
+
+  .stats {
+    display: flex;
+    justify-content: space-around;
+  }
 }
 
 @media (min-width: 70em) {
